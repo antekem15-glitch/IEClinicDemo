@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "site_name": "Merrion Square Aesthetics & Private Medicine Clinic [DEMO]",
+  "jurisdiction": "IE",
+  "language": "en-IE",
+  "demo_mode": true,
+  "base_url": "https://merrionmedical-demo.ie",
+  "resources": [
+    {
+      "path": "/",
+      "title": "Doctor-Led Aesthetic Medicine & Private Clinic Dublin 2 [DEMO]",
+      "category": "landing",
+      "summary": "Overview of IMC-registered private physician consultations, evidence-based aesthetic medicine, pre-visit triage selector, and appointment request form."
+    },
+    {
+      "path": "/treatments",
+      "title": "Clinical Treatments & Consultation Scope [DEMO]",
+      "category": "services",
+      "summary": "Detailed scope covering medical dermatology, preventive private medicine, skin diagnostics, and doctor-assessed aesthetic procedures."
+    },
+    {
+      "path": "/team",
+      "title": "IMC-Registered Doctors & Clinical Team [DEMO]",
+      "category": "team",
+      "summary": "Profiles of fictional [DEMO] physicians and clinical staff with qualifications, Medical Council registration structure, and anti-stock-photo PhotoSlots."
+    },
+    {
+      "path": "/fees",
+      "title": "Transparent Fees, Irish VAT & Insurance Guide [DEMO]",
+      "category": "pricing",
+      "summary": "Indicative [DEMO] consultation and procedure fee guide separating VAT-exempt medical care from 23% VAT purely cosmetic procedures, plus Med 1 tax relief notes."
+    },
+    {
+      "path": "/patient-journey",
+      "title": "Patient Journey, Preparation & Clinic Environment [DEMO]",
+      "category": "process",
+      "summary": "Appointment preparation checklist, digital pre-visit intake overview, aftercare access, and verified clinic space PhotoSlots."
+    },
+    {
+      "path": "/contact",
+      "title": "Book a Consultation & Dublin 2 Reception [DEMO]",
+      "category": "contact",
+      "summary": "Consultation booking form with GDPR health-data privacy notice, Dublin 2 clinic contact details, and 2-click privacy map shield."
+    },
+    {
+      "path": "/legal-notice",
+      "title": "Legal Notice & Statutory Disclosures (Ireland)",
+      "category": "legal",
+      "summary": "Irish Companies Act 2014, E-Commerce Regulations 2003, IMC governance, and Consumer Rights Act 2022 disclosures."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy & Health Data Notice (EU GDPR & Irish DPA 2018)",
+      "category": "legal",
+      "summary": "Art. 6 and Art. 9 GDPR health data processing, Irish ePrivacy S.I. No. 336/2011 cookies, DPC Dublin details, and quarterly /team audit obligation."
+    },
+    {
+      "path": "/accessibility",
+      "title": "Accessibility Statement (WCAG 2.2 AA & S.I. No. 636/2023)",
+      "category": "legal",
+      "summary": "WCAG 2.2 Level AA, EN 301 549 v3.2.1, and Irish European Accessibility Act conformance statement."
+    }
+  ]
+}

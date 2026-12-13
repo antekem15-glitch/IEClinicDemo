@@ -1,0 +1,18 @@
+# Merrion Square Aesthetics & Private Medicine Clinic [DEMO]
+
+> Doctor-led aesthetic medicine, medical dermatology, and private consultant clinic in Dublin 2, Republic of Ireland. Demonstration prototype built for Irish regulatory compliance (IMC, EU GDPR, Irish DPA 2018, S.I. No. 336/2011, S.I. No. 636/2023). All clinical profiles, CRO/IMC identifiers, and indicative fee schedules are fictional [DEMO] entries.
+
+## Main Clinic Pages
+
+- [Home & Consultation Triage](https://merrionmedical-demo.ie/): Overview of doctor-led aesthetic medicine and private GP/dermatology consultations in Dublin 2, consultation pathway, and pre-visit booking intake.
+- [Treatments & Clinical Scope](https://merrionmedical-demo.ie/treatments): Medical dermatology, doctor-led regenerative aesthetics, skin diagnostics, and private physician consultations with clear prescription-only consultation protocols.
+- [Doctors & Clinical Team](/team): Full profiles of our fictional [DEMO] IMC-registered physicians, medical director, and clinical nurse specialist with uniform 3:4 PhotoSlots (zero stock portraits).
+- [Fees, VAT & Insurance Guide](https://merrionmedical-demo.ie/fees): Transparent indicative [DEMO] fees distinguishing VAT-exempt medical care from 23% VAT cosmetic procedures, plus VHI, Laya, Irish Life Health, and Revenue Med 1 guidance.
+- [Patient Journey & Preparation](https://merrionmedical-demo.ie/patient-journey): Step-by-step appointment timeline, pre-visit medical intake checklist, aftercare governance, and clinic environment slots.
+- [Book Consultation & Contact](https://merrionmedical-demo.ie/contact): Online consultation request form with prominent Art. 9/Art. 13 GDPR notice, direct reception desk telephone, and 2-click privacy-blocked Dublin 2 map.
+
+## Regulatory & Legal Disclosures (Republic of Ireland)
+
+- [Legal Notice & Corporate Information](https://merrionmedical-demo.ie/legal-notice): Companies Act 2014, E-Commerce Regulations 2003, Medical Council of Ireland registration framework, and Consumer Rights Act 2022 disclosures.
+- [Privacy Policy & Health Data Notice](https://merrionmedical-demo.ie/privacy): EU GDPR Art. 6 & Art. 9 health data safeguards, Irish Data Protection Act 2018, S.I. No. 336/2011 cookies, DPC Dublin contact, and quarterly /team audit governance.
+- [Accessibility Statement](https://merrionmedical-demo.ie/accessibility): WCAG 2.2 Level AA, EN 301 549 v3.2.1, and Irish S.I. No. 636/2023 compliance statement.
