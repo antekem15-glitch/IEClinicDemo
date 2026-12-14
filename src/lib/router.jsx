@@ -7,15 +7,17 @@ const RouterContext = createContext({
   navigate: () => {},
 });
 
-function readLocation() {
+function readLocation(initialPath) {
   if (typeof window === 'undefined') {
-    return { pathname: '/', search: '', hash: '' };
+    const raw = initialPath || '/';
+    const normalized = raw.length > 1 && raw.endsWith('/') ? raw.slice(0, -1) : raw;
+    return { pathname: normalized, search: '', hash: '' };
   }
   const rawPath = window.location.pathname || '/';
   const normalized = rawPath.length > 1 && rawPath.endsWith('/') ? rawPath.slice(0, -1) : rawPath;
   return {
     pathname: normalized,
-    search: window.location.search || '',
+    search: '',
     hash: window.location.hash || '',
   };
 }
@@ -40,12 +42,21 @@ function scrollToHashOrTop(hash) {
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
-export function RouterProvider({ children }) {
-  const [loc, setLoc] = useState(readLocation);
+export function RouterProvider({ children, initialPath }) {
+  const [loc, setLoc] = useState(() => readLocation(initialPath));
 
   useEffect(() => {
+    if (window.location.search) {
+      setLoc((prev) => ({
+        ...prev,
+        search: window.location.search || '',
+      }));
+    }
     const onPopState = () => {
-      const next = readLocation();
+      const next = {
+        ...readLocation(),
+        search: window.location.search || '',
+      };
       setLoc(next);
       scrollToHashOrTop(next.hash);
     };

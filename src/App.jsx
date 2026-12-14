@@ -1,21 +1,20 @@
-import React, { Suspense, lazy, useEffect } from 'react';
+import React, { useEffect } from 'react';
 import { RouterProvider, useRouter } from './lib/router.jsx';
 import Header from './components/Header.jsx';
 import Footer from './components/Footer.jsx';
 import CookieConsent from './components/CookieConsent.jsx';
 import HomePage from './pages/HomePage.jsx';
+import TreatmentsPage from './pages/TreatmentsPage.jsx';
+import TeamPage from './pages/TeamPage.jsx';
+import FeesPage from './pages/FeesPage.jsx';
+import PatientJourneyPage from './pages/PatientJourneyPage.jsx';
+import ContactPage from './pages/ContactPage.jsx';
+import LegalNoticePage from './pages/LegalNoticePage.jsx';
+import PrivacyPage from './pages/PrivacyPage.jsx';
+import AccessibilityPage from './pages/AccessibilityPage.jsx';
+import NotFoundPage from './pages/NotFoundPage.jsx';
 
-const TreatmentsPage = lazy(() => import('./pages/TreatmentsPage.jsx'));
-const TeamPage = lazy(() => import('./pages/TeamPage.jsx'));
-const FeesPage = lazy(() => import('./pages/FeesPage.jsx'));
-const PatientJourneyPage = lazy(() => import('./pages/PatientJourneyPage.jsx'));
-const ContactPage = lazy(() => import('./pages/ContactPage.jsx'));
-const LegalNoticePage = lazy(() => import('./pages/LegalNoticePage.jsx'));
-const PrivacyPage = lazy(() => import('./pages/PrivacyPage.jsx'));
-const AccessibilityPage = lazy(() => import('./pages/AccessibilityPage.jsx'));
-const NotFoundPage = lazy(() => import('./pages/NotFoundPage.jsx'));
-
-const PAGE_TITLES = {
+export const PAGE_TITLES = {
   '/': 'Merrion Square Aesthetics & Private Medicine Clinic [DEMO] | Dublin 2, Ireland',
   '/treatments': 'Treatments & Clinical Consultations | Merrion Square Clinic [DEMO]',
   '/team': 'IMC-Registered Doctors & Clinical Team | Merrion Square Clinic [DEMO]',
@@ -35,55 +34,33 @@ function RouteView() {
       PAGE_TITLES[pathname] || 'Page Not Found (404) | Merrion Square Clinic [DEMO]';
   }, [pathname]);
 
-  let content;
   switch (pathname) {
     case '/':
-      content = <HomePage />;
-      break;
+      return <HomePage />;
     case '/treatments':
-      content = <TreatmentsPage />;
-      break;
+      return <TreatmentsPage />;
     case '/team':
-      content = <TeamPage />;
-      break;
+      return <TeamPage />;
     case '/fees':
-      content = <FeesPage />;
-      break;
+      return <FeesPage />;
     case '/patient-journey':
-      content = <PatientJourneyPage />;
-      break;
+      return <PatientJourneyPage />;
     case '/contact':
-      content = <ContactPage />;
-      break;
+      return <ContactPage />;
     case '/legal-notice':
-      content = <LegalNoticePage />;
-      break;
+      return <LegalNoticePage />;
     case '/privacy':
-      content = <PrivacyPage />;
-      break;
+      return <PrivacyPage />;
     case '/accessibility':
-      content = <AccessibilityPage />;
-      break;
+      return <AccessibilityPage />;
     default:
-      content = <NotFoundPage />;
+      return <NotFoundPage />;
   }
-
-  return (
-    <Suspense
-      fallback={
-        <div className="mx-auto max-w-7xl px-4 py-24 text-center text-base font-semibold text-[#134E4A]">
-          Loading clinical page...
-        </div>
-      }
-    >
-      {content}
-    </Suspense>
-  );
 }
 
-export default function App() {
+export default function App({ initialPath } = {}) {
   return (
-    <RouterProvider>
+    <RouterProvider initialPath={initialPath}>
       <div className="min-h-screen bg-[#FAFAFA] text-[#0F172A]">
         <a href="#main-content" className="skip-link">
           Skip to main content
